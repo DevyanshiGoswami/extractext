@@ -206,4 +206,9 @@ OCR-Text-Extractor/
 
 ## 👨‍💻 Author
 
-Developed as a web-based OCR system for extracting text from selected image regions using Streamlit and Tesseract OCR.
+Developed as a web-based OCR system for extracting text from selected image regions using Streamlit and Tesseract OCR.  
+
+
+https://github.com/user-attachments/assets/2155b5ef-0876-431c-ace9-a4a21f3ed2fe
+
+
